@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mis pedidos · Tienda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="nav site-header">
+    <a class="nav-brand" href="index.html"><span class="brand-dot"></span>Tienda</a>
+    <nav class="site-nav">
+      <a href="index.html">Catálogo</a>
+      <a href="pedidos.html" aria-current="page">Mis pedidos</a>
+      <a href="mis-productos.html">Mis productos</a>
+    </nav>
+    <div class="header-user">
+      <span>Laura Martín</span>
+      <a class="btn btn-primary cart-link" href="carrito.html"><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.14 58.87A8 8 0 0 0 216 56H54.68l-4.89-26.86A16 16 0 0 0 34.05 16H16a8 8 0 0 0 0 16h18l25.56 140.29a24 24 0 0 0 5.33 11.27 28 28 0 1 0 44.4 8.44h45.42a27.75 27.75 0 0 0-2.71 12 28 28 0 1 0 28-28H83.17a8 8 0 0 1-7.87-6.57L72.13 152h116a24 24 0 0 0 23.61-19.71l12.16-66.86a8 8 0 0 0-1.76-6.56ZM96 204a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm96 0a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm4-74.57a8 8 0 0 1-7.9 6.57H69.22L57.59 72h148.82Z"/></svg> Carrito <span class="tag tag-accent">3</span></a>
+    </div>
+  </header>
+  <main class="container">
+    <div class="page-head"><div><h1 class="page-title">Mis pedidos</h1></div></div>
+    <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>Nº</th><th>Producto</th><th>Fecha pedido</th><th>Entrega</th><th class="num">Cant.</th><th class="num">Precio ud.</th><th class="num">Total</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="dim">#103</td>
+            <td>Teclado mecánico TKL</td>
+            <td>24 nov 2026</td>
+            <td><span class="tag tag-accent">Pendiente</span></td>
+            <td class="num">1</td>
+            <td class="num">109,00 €</td>
+            <td class="num strong">109,00 €</td>
+          </tr>
+          <tr>
+            <td class="dim">#102</td>
+            <td>Lámpara de mesa de nogal</td>
+            <td>18 nov 2026</td>
+            <td><span class="tag tag-outline">22 nov 2026</span></td>
+            <td class="num">2</td>
+            <td class="num">64,50 €</td>
+            <td class="num strong">129,00 €</td>
+          </tr>
+          <tr>
+            <td class="dim">#101</td>
+            <td>Auriculares inalámbricos</td>
+            <td>2 nov 2026</td>
+            <td><span class="tag tag-outline">5 nov 2026</span></td>
+            <td class="num">1</td>
+            <td class="num">129,90 €</td>
+            <td class="num strong">129,90 €</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

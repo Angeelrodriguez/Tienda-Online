@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo · Tienda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="nav site-header">
+    <a class="nav-brand" href="index.html"><span class="brand-dot"></span>Tienda</a>
+    <nav class="site-nav">
+      <a href="index.html" aria-current="page">Catálogo</a>
+      <a href="pedidos.html">Mis pedidos</a>
+      <a href="mis-productos.html">Mis productos</a>
+    </nav>
+    <div class="header-user">
+      <span>Laura Martín</span>
+      <a class="btn btn-primary cart-link" href="carrito.html"><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.14 58.87A8 8 0 0 0 216 56H54.68l-4.89-26.86A16 16 0 0 0 34.05 16H16a8 8 0 0 0 0 16h18l25.56 140.29a24 24 0 0 0 5.33 11.27 28 28 0 1 0 44.4 8.44h45.42a27.75 27.75 0 0 0-2.71 12 28 28 0 1 0 28-28H83.17a8 8 0 0 1-7.87-6.57L72.13 152h116a24 24 0 0 0 23.61-19.71l12.16-66.86a8 8 0 0 0-1.76-6.56ZM96 204a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm96 0a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm4-74.57a8 8 0 0 1-7.9 6.57H69.22L57.59 72h148.82Z"/></svg> Carrito <span class="tag tag-accent">3</span></a>
+    </div>
+  </header>
+  <main class="container">
+    <div class="page-head">
+      <div>
+        <span class="eyebrow">Catálogo</span>
+        <h1 class="page-title">Productos de nuestros vendedores</h1>
+        <p class="muted">8 productos disponibles</p>
+      </div>
+      <form class="toolbar" action="index.html" method="get">
+        <input class="input" name="q" type="search" placeholder="Buscar producto…">
+        <div class="seg" role="radiogroup" aria-label="Ordenar">
+          <label class="seg-opt"><input type="radio" name="orden" value="rel" checked>Relevancia</label>
+          <label class="seg-opt"><input type="radio" name="orden" value="asc">Precio ↑</label>
+          <label class="seg-opt"><input type="radio" name="orden" value="desc">Precio ↓</label>
+        </div>
+        <button class="btn btn-secondary" type="submit">Buscar</button>
+      </form>
+    </div>
+    <div class="grid">
+      <a class="card product-card" href="producto.html">
+        <div class="ph"><img src="img/portatil.jpg" alt="Portátil 14&quot; Ryzen 7"></div>
+        <div class="info">
+          <span class="seller">Electro Norte</span>
+          <span class="card-title">Portátil 14&quot; Ryzen 7</span>
+          <div class="price-row"><span class="price">899,00 €</span><span class="tag tag-outline">En stock</span></div>
+        </div>
+      </a>
+      <a class="card product-card" href="producto.html">
+        <div class="ph"><img src="img/auriculares.jpg" alt="Auriculares inalámbricos"></div>
+        <div class="info">
+          <span class="seller">Electro Norte</span>
+          <span class="card-title">Auriculares inalámbricos</span>
+          <div class="price-row"><span class="price">129,90 €</span><span class="tag tag-outline">En stock</span></div>
+        </div>
+      </a>
+      <a class="card product-card" href="producto.html">
+        <div class="ph"><img src="img/lampara.jpg" alt="Lámpara de mesa de nogal"></div>
+        <div class="info">
+          <span class="seller">Taller Okapi</span>
+          <span class="card-title">Lámpara de mesa de nogal</span>
+          <div class="price-row"><span class="price">64,50 €</span><span class="tag tag-accent">Quedan 3</span></div>
+        </div>
+      </a>
+      <a class="card product-card" href="producto.html">
+        <div class="ph"><img src="img/taza.jpg" alt="Taza de cerámica esmaltada"></div>
+        <div class="info">
+          <span class="seller">Taller Okapi</span>
+          <span class="card-title">Taza de cerámica esmaltada</span>
+          <div class="price-row"><span class="price">18,00 €</span><span class="tag tag-neutral">Agotado</span></div>
+        </div>
+      </a>
+      <a class="card product-card" href="producto.html">
+        <div class="ph"><img src="img/mochila.jpg" alt="Mochila de lona encerada"></div>
+        <div class="info">
+          <span class="seller">Laura Martín</span>
+          <span class="card-title">Mochila de lona encerada</span>
+          <div class="price-row"><span class="price">79,00 €</span><span class="tag tag-outline">En stock</span></div>
+        </div>
+      </a>
+      <a class="card product-card" href="producto.html">
+        <div class="ph"><img src="img/teclado.jpg" alt="Teclado mecánico TKL"></div>
+        <div class="info">
+          <span class="seller">Electro Norte</span>
+          <span class="card-title">Teclado mecánico TKL</span>
+          <div class="price-row"><span class="price">109,00 €</span><span class="tag tag-outline">En stock</span></div>
+        </div>
+      </a>
+      <a class="card product-card" href="producto.html">
+        <div class="ph"><img src="img/cuaderno.jpg" alt="Cuaderno A5 tapa dura"></div>
+        <div class="info">
+          <span class="seller">Laura Martín</span>
+          <span class="card-title">Cuaderno A5 tapa dura</span>
+          <div class="price-row"><span class="price">12,50 €</span><span class="tag tag-outline">En stock</span></div>
+        </div>
+      </a>
+      <a class="card product-card" href="producto.html">
+        <div class="ph"><img src="img/maceta.jpg" alt="Maceta de terracota"></div>
+        <div class="info">
+          <span class="seller">Taller Okapi</span>
+          <span class="card-title">Maceta de terracota</span>
+          <div class="price-row"><span class="price">22,00 €</span><span class="tag tag-outline">En stock</span></div>
+        </div>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

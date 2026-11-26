@@ -1,5 +1,2 @@
-build/
-dist/
-nbproject/private/
-target/
-*.class
+/Proyecto Cliente/nbproject/private/
+/Tienda-Onlina/nbproject/private/

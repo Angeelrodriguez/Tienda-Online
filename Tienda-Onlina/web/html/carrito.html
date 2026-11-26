@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carrito · Tienda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="nav site-header">
+    <a class="nav-brand" href="index.html"><span class="brand-dot"></span>Tienda</a>
+    <nav class="site-nav">
+      <a href="index.html">Catálogo</a>
+      <a href="pedidos.html">Mis pedidos</a>
+      <a href="mis-productos.html">Mis productos</a>
+    </nav>
+    <div class="header-user">
+      <span>Laura Martín</span>
+      <a class="btn btn-primary cart-link" href="carrito.html"><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.14 58.87A8 8 0 0 0 216 56H54.68l-4.89-26.86A16 16 0 0 0 34.05 16H16a8 8 0 0 0 0 16h18l25.56 140.29a24 24 0 0 0 5.33 11.27 28 28 0 1 0 44.4 8.44h45.42a27.75 27.75 0 0 0-2.71 12 28 28 0 1 0 28-28H83.17a8 8 0 0 1-7.87-6.57L72.13 152h116a24 24 0 0 0 23.61-19.71l12.16-66.86a8 8 0 0 0-1.76-6.56ZM96 204a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm96 0a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm4-74.57a8 8 0 0 1-7.9 6.57H69.22L57.59 72h148.82Z"/></svg> Carrito <span class="tag tag-accent">3</span></a>
+    </div>
+  </header>
+  <main class="container">
+    <div class="page-head"><div><h1 class="page-title">Carrito</h1></div></div>
+    <form class="cart-layout" action="pedidos.html" method="post">
+      <div class="cart-lines">
+        <div class="card cart-line">
+          <div class="ph"><img src="img/auriculares.jpg" alt="Auriculares inalámbricos"></div>
+          <div class="info"><span class="strong">Auriculares inalámbricos</span><small>129,90 € / ud · Electro Norte</small></div>
+          <input class="input qty-input" type="number" name="cantidad[2]" min="0" max="14" value="1" aria-label="Cantidad">
+          <span class="subtotal">129,90 €</span>
+        </div>
+        <div class="card cart-line">
+          <div class="ph"><img src="img/lampara.jpg" alt="Lámpara de mesa de nogal"></div>
+          <div class="info"><span class="strong">Lámpara de mesa de nogal</span><small>64,50 € / ud · Taller Okapi</small></div>
+          <input class="input qty-input" type="number" name="cantidad[3]" min="0" max="3" value="2" aria-label="Cantidad">
+          <span class="subtotal">129,00 €</span>
+        </div>
+        <div class="card cart-line">
+          <div class="ph"><img src="img/cuaderno.jpg" alt="Cuaderno A5 tapa dura"></div>
+          <div class="info"><span class="strong">Cuaderno A5 tapa dura</span><small>12,50 € / ud · Laura Martín</small></div>
+          <input class="input qty-input" type="number" name="cantidad[7]" min="0" max="40" value="3" aria-label="Cantidad">
+          <span class="subtotal">37,50 €</span>
+        </div>
+      </div>
+      <aside class="card elev-md summary">
+        <div class="card-title" style="font-size:15px">Resumen</div>
+        <div class="row"><span>Productos (6)</span><span>296,40 €</span></div>
+        <div class="row"><span>Envío</span><span>Gratis</span></div>
+        <div class="fade-rule"></div>
+        <div class="row total"><span>Total</span><span>296,40 €</span></div>
+        <button class="btn btn-primary btn-block" type="submit">Confirmar pedido</button>
+        <p class="note">Se registra un pedido por cada producto, con el precio unitario actual.</p>
+      </aside>
+    </form>
+  </main>
+</body>
+</html>
