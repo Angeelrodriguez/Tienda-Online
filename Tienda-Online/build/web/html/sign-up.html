@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta · Tienda</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="auth-page">
+  <header class="auth-header">
+    <a class="nav-brand" href="index.html"><span class="brand-dot"></span>Tienda</a>
+    <a class="btn btn-secondary" href="sign-in.html">Iniciar sesión</a>
+  </header>
+
+  <main class="auth-shell">
+    <section class="auth-card auth-card-wide">
+
+      <div class="auth-intro">
+        <span class="eyebrow">Tu cuenta</span>
+        <h1>Crea tu cuenta</h1>
+        <p class="muted">Compra en la tienda y vende tus propios productos.</p>
+      </div>
+
+      <!-- Avisos generales: los gestiona el JS -->
+      <div id="successMessage" class="message ok" hidden></div>
+      <div id="formError" class="message" role="alert" hidden></div>
+
+      <!-- novalidate: desactiva los avisos del navegador para que los errores los muestre
+           controllerSignUp.js. Las reglas (required, pattern, minlength...) se siguen leyendo
+           de los atributos. El envío lo hace el JS con fetch, por eso no hay action -->
+      <form id="signupForm" class="auth-form" novalidate>
+
+        <!-- Sección 1: datos personales -->
+        <div class="section">Datos personales</div>
+        <div class="auth-grid auth-grid-name">
+          <div class="field">
+            <label for="firstName">Nombre</label>
+            <input class="input" type="text" id="firstName" name="firstName" placeholder="Laura" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="lastName">Apellidos</label>
+            <input class="input" type="text" id="lastName" name="lastName" placeholder="Martín" autocomplete="family-name" required>
+          </div>
+          <div class="field">
+            <label for="middleInitial">Inicial</label>
+            <!-- Inicial opcional: máximo 1 carácter y solo letras (pattern) -->
+            <input class="input" type="text" id="middleInitial" name="middleInitial" placeholder="A" maxlength="1" pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]" title="Una sola letra">
+          </div>
+        </div>
+
+        <!-- Sección 2: dirección -->
+        <div class="section">Dirección</div>
+        <div class="field">
+          <label for="street">Calle</label>
+          <input class="input" type="text" id="street" name="street" placeholder="Calle Mayor 12" autocomplete="street-address" required>
+        </div>
+        <div class="auth-grid auth-grid-city">
+          <div class="field">
+            <label for="city">Ciudad</label>
+            <input class="input" type="text" id="city" name="city" placeholder="Madrid" autocomplete="address-level2" required>
+          </div>
+          <div class="field">
+            <label for="state">Provincia</label>
+            <input class="input" type="text" id="state" name="state" placeholder="Madrid" autocomplete="address-level1" required>
+          </div>
+          <div class="field">
+            <label for="zip">Código postal</label>
+            <!-- Exactamente 5 dígitos. inputmode="numeric" abre el teclado numérico en móviles;
+                 title es el mensaje que se muestra si no cumple el pattern -->
+            <input class="input" type="text" id="zip" name="zip" placeholder="28001" inputmode="numeric" pattern="[0-9]{5}" title="5 dígitos" autocomplete="postal-code" required>
+          </div>
+        </div>
+
+        <!-- Sección 3: datos de la cuenta -->
+        <div class="section">Cuenta</div>
+        <div class="auth-grid auth-grid-account">
+          <div class="field">
+            <label for="phone">Teléfono</label>
+            <!-- Solo dígitos, entre 7 y 15 -->
+            <input class="input" type="tel" id="phone" name="phone" placeholder="600123456" pattern="[0-9]{7,15}" title="Solo dígitos (7–15)" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <!-- El formato lo valida el JS con el mismo patrón que sign-in (EMAIL_PATTERN) -->
+            <input class="input" type="email" id="email" name="email" placeholder="tu@email.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="password">Contraseña</label>
+            <!-- Mínimo 8 caracteres (minlength) -->
+            <input class="input" type="password" id="password" name="password" placeholder="Mín. 8 caracteres" minlength="8" autocomplete="new-password" required>
+          </div>
+          <div class="field">
+            <label for="confirm">Confirmar contraseña</label>
+            <!-- Que coincida con la anterior lo comprueba el JS -->
+            <input class="input" type="password" id="confirm" name="confirm" placeholder="••••••••" minlength="8" autocomplete="new-password" required>
+          </div>
+        </div>
+
+        <!-- Casilla obligatoria: no se puede enviar sin aceptar los términos -->
+        <label class="check-row"><input type="checkbox" id="terms" name="terms" required> <span>Acepto los términos y condiciones</span></label>
+
+        <!-- La clase signup-btn la busca el JS -->
+        <button type="submit" class="btn btn-primary auth-submit signup-btn">Crear cuenta</button>
+      </form>
+
+      <p class="auth-switch">¿Ya tienes cuenta? <a href="sign-in.html">Inicia sesión</a></p>
+    </section>
+  </main>
+
+  <!-- Script cargado como módulo (necesario porque usa import/export) -->
+  <script type="module" src="../js/controllerSignUp.js"></script>
+</body>
+</html>
